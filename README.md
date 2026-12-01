@@ -7,9 +7,29 @@
 [![React Router](https://img.shields.io/badge/React_Router-v7-CA4245?logo=reactrouter\&logoColor=white)](https://reactrouter.com/)
 [![Zod](https://img.shields.io/badge/Zod-Validation-3E67B1?logo=zod\&logoColor=white)](https://zod.dev/)
 
-**DevJobs** es una plataforma web que conecta a desarrolladores con empresas que buscan talento tecnológico. Permite buscar ofertas de empleo, enviar solicitudes y dar seguimiento a las postulaciones. También cuenta con herramientas para que las empresas publiquen ofertas y administren a sus candidatos. 
+**DevJobs** es una plataforma web que conecta a desarrolladores con empresas que buscan talento tecnológico. Permite buscar ofertas de empleo, enviar solicitudes y dar seguimiento a las postulaciones. También cuenta con herramientas para que las empresas publiquen ofertas y administren a sus candidatos.
+
+🌐 **Web publicada:** [https://webdevjobs.netlify.app/](https://webdevjobs.netlify.app/)
 
 **Nota:** Este proyecto está hecho en base al proyecto del Bootcamp **[JSCamp.dev](https://jscamp.dev/) 2025 de [@midudev](https://github.com/midudev)** pero mucho mas extenso y con mas funcionalidades.
+
+---
+
+## 🎨 Diseño y Capturas de Pantalla
+
+| Inicio | Búsqueda de Empleos |
+| :---: | :---: |
+| ![Inicio](src/user-attachments/image.png) | ![Empleos](src/user-attachments/assets/image.png) |
+| **Empresas** | **Detalle de Empleo** |
+| ![Empresas](src/user-attachments/assets/image%20copy.png) | ![Detalle de Empleo](src/user-attachments/assets/image%20copy%202.png) |
+| **Detalle de Empresa** | **Iniciar Sesión** |
+| ![Detalle de Empresa](src/user-attachments/assets/image%20copy%203.png) | ![Iniciar Sesión](src/user-attachments/assets/image%20copy%204.png) |
+| **Perfil — Mi Área** | **Perfil — Mi CV** |
+| ![Mi Área](src/user-attachments/assets/image%20copy%205.png) | ![Mi CV](src/user-attachments/assets/image%20copy%206.png) |
+| **Mis Candidaturas** | **Favoritos y Menú de Usuario** |
+| ![Mis Candidaturas](src/user-attachments/assets/image%20copy%207.png) | ![Favoritos](src/user-attachments/assets/image%20copy%208.png) |
+
+🎨 **Diseño original:** [Ver proyecto en Google Stitch](https://stitch.google.com/u/1/projects/5674469771182354461)
 
 ---
 
